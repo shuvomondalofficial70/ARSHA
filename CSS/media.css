@@ -1,0 +1,580 @@
+@media only screen and (max-width : 576px) {
+
+  header {
+    width: 100%;
+    height: auto;
+    background-color: var(--color1);
+  }
+
+  .header-container {
+    width: 97%;
+    height: auto;
+  }
+
+  .logo a {
+    font-size: 35px;
+  }
+
+  .navbar {
+    display: none;
+  }
+
+  .list {
+    display: block;
+    font-size: 24px;
+  }
+
+
+  #hero-section {
+    width: 100%;
+    height: auto;
+    background-color: var(--color1);
+  }
+
+  .hero-container {
+    width: 95%;
+    height: auto;
+
+  }
+
+  .hero-box {
+    width: 97%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .hero-content {
+    width: 100%;
+    height: auto;
+
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .hero-content p {
+    font-size: 17px;
+    padding-bottom: 15px;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: auto;
+    margin-top: 50px;
+  }
+
+  .hero-image img {
+    width: 90%;
+    height: auto;
+  }
+
+
+  .hero-content {
+    order: 1;
+  }
+
+  .hero-image {
+    order: 2;
+  }
+
+  #clint-info {
+    width: 100%;
+    height: auto;
+    background-color: var(--color5);
+  }
+
+  .clint-container {
+    width: 97%;
+    height: auto;
+  }
+
+  .about-container {
+    width: 90%;
+    grid-template-columns: 1fr;
+    /* gap: 30px; */
+  }
+
+  .about-content2 p {
+    padding: 0 15px;
+  }
+
+  .about-content2 button {
+    margin-left: 15px;
+  }
+
+  .section-info h2 {
+    font-size: 25px;
+    padding: 0;
+  }
+
+  .why-us-container {
+    width: 90%;
+    grid-template-columns: 1fr;
+  }
+
+  .why-us-content1 h2 {
+    font-size: 25px;
+    margin-top: 25px;
+  }
+
+  .why-us-content1 nav {
+    margin-top: 49px;
+  }
+
+  .why-us-content1 nav ul li {
+    font-size: 16px;
+  }
+
+  .why-us-content1 {
+    order: 2;
+  }
+
+  .why-us-content2 {
+    order: 1;
+  }
+
+  .skill-container {
+    width: 90%;
+    grid-template-columns: 1fr;
+  }
+
+  .skill-content h2 {
+    font-size: 22px;
+    padding: 22px 0;
+  }
+
+  .skill-content p {
+    padding: 0 25px;
+  }
+
+  .skill-content nav ul li {
+    font-size: 14px;
+  }
+
+  .skill-content {
+    order: 1;
+  }
+
+  .silll-img {
+    order: 2;
+  }
+
+  .silll-img img {
+    background-color: var(--color5);
+    box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.2);
+  }
+
+  .section-info {
+    width: 97%;
+    height: auto;
+  }
+
+  #services {
+    width: 100%;
+    height: auto;
+
+  }
+
+  .service-container {
+    width: 90%;
+    grid-template-columns: 1fr;
+  }
+
+  #work-process {
+    width: 100%;
+    height: auto;
+
+  }
+
+  .process-container {
+    width: 90%;
+    margin: auto;
+    grid-template-columns: auto;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .process-box {
+    width: 100%;
+    height: auto;
+  }
+
+  .cta-container {
+    width: 90%;
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .team-container {
+    width: 90%;
+    grid-template-columns: 1fr;
+  }
+
+  .team-box {
+    width: 100%;
+    height: auto;
+  }
+
+  .team-image {
+    width: 160px;
+    height: 110px;
+    gap: 40px;
+  }
+
+  .team-image img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .team-box {
+    flex-direction: column;
+    gap: 80px;
+  }
+
+  .team-content {
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .team-content .line {
+    margin: auto;
+  }
+
+  .price-container {
+    width: 90%;
+    grid-template-columns: 1fr;
+  }
+
+  .price-box {
+    width: 100%;
+    height: auto;
+  }
+
+  .questions-container {
+    width: 90%;
+    height: auto;
+  }
+
+  .questions-content {
+    padding: 15px;
+  }
+
+  .questions-content p {
+    font-size: 18px;
+  }
+
+  .Subscribe-container {
+    width: 90%;
+    grid-template-columns: 1fr;
+  }
+
+  .Subscribe-content h3 {
+    font-size: 28px;
+  }
+
+  .Subscribe-image {
+    width: 70%;
+    margin: auto;
+  }
+
+  .Subscribe-image img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .Subscribe-image {
+    order: 1;
+  }
+
+  .Subscribe-content {
+    order: 2;
+  }
+
+  .process-content {
+    padding-top: 25px;
+  }
+
+  .blog-box {
+    width: 100%;
+    height: auto;
+  }
+
+  .msg {
+    width: 90%;
+  }
+
+  .msg button {
+    width: 70px;
+  }
+
+  #contact {
+    width: 90%;
+    margin: auto;
+  }
+
+  .contact-container {
+    width: 100%;
+    grid-template-columns: auto;
+    justify-content: center;
+  }
+
+  .contact-details {
+    width: 100%;
+    grid-template-columns: auto;
+    justify-content: space-between;
+    justify-items: stretch;
+  }
+
+  .contact-form {
+    width: 100%;
+    justify-content: space-between;
+    justify-items: stretch;
+  }
+
+  .contact-form {
+    order: 1;
+  }
+
+  .contact-details {
+    order: 2;
+  }
+
+  textarea {
+    width: 95%;
+  }
+
+  .join-container {
+    width: 90%;
+  }
+
+  .test-container {
+    width: 90%;
+  }
+
+
+
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-contact {
+    justify-content: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+}
+
+
+
+
+@media (max-width: 1024px) and (min-width: 768px) {
+
+  /* ---------- HEADER ---------- */
+  .header-container {
+    width: 97%;
+    padding: 0 25px;
+  }
+
+  .navbar {
+    display: none;
+  }
+
+  .list {
+    display: block;
+    font-size: 24px;
+  }
+
+
+  .header-btn a {
+    padding: 8px 18px;
+    font-size: 14px;
+  }
+
+  /* ---------- HERO ---------- */
+
+  .hero-container {
+    width: 97%;
+    height: auto;
+  }
+
+
+  .hero-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image img {
+    width: 70%;
+    margin: auto;
+  }
+
+  /* ---------- CLINT INFO ---------- */
+
+  .clint-container {
+    width: 97%;
+    height: auto;
+  }
+
+  /* ---------- ABOUT ---------- */
+  .about-container {
+    width: 97%;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  /* ---------- WHY US ---------- */
+  .why-us-container {
+    width: 97%;
+    flex-direction: column;
+  }
+
+  .why-us-content2 img {
+    width: 80%;
+    margin: auto;
+  }
+
+  /* ---------- SKILLS ---------- */
+  .skill-container {
+    width: 97%;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .silll-img img {
+    width: 80%;
+    margin: auto;
+  }
+
+  /* ---------- SERVICES ---------- */
+  .service-container {
+    width: 97%;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* ---------- WORK PROCESS ---------- */
+  .process-box {
+    width: 45%;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .process-image img {
+    width: 80%;
+    margin: auto;
+  }
+
+  /* ---------- CALL TO ACTION ---------- */
+
+  .cta-container {
+    width: 97%;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+  /* ---------- PORTFOLIO ---------- */
+  .portfolio-container {
+    width: 97%;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 0 30px;
+  }
+
+  /* ---------- TEAM ---------- */
+  .team-container {
+    width: 97%;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* ---------- PRICING ---------- */
+  .price-container {
+    width: 97%;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  /* ---------- TESTIMONIALS ---------- */
+  .test-container {
+    width: 100vw;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+  .item {
+    width: 100vw;
+  }
+
+  .test-box {
+    width: 100%;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* ---------- FAQ ---------- */
+
+  .questions-container {
+    width: 97%;
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  /* ---------- BLOG ---------- */
+  .process-container {
+    width: 97%;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .blog-box {
+    width: 45%;
+  }
+
+  .blog-box .process-image img {
+    width: 100%;
+  }
+
+  /* ---------- CONTACT ---------- */
+  .contact-container {
+    width: 97%;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .google-map iframe {
+    width: 100%;
+    height: 300px;
+  }
+
+
+  /* ---------- join ---------- */
+
+  .join-container {
+    width: 97%;
+  }
+
+  /* ---------- SUBSCRIBE ---------- */
+  .Subscribe-container {
+    width: 97%;
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .Subscribe-image img {
+    width: 70%;
+    margin: auto;
+  }
+
+  /* ---------- FOOTER ---------- */
+  .footer-container {
+    width: 97%;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
